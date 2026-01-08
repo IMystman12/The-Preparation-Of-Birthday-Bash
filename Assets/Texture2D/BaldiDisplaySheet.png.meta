@@ -1,0 +1,1081 @@
+fileFormatVersion: 2
+guid: f39ae138fb5563a43bca490073db13ad
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -406032820659864940
+    second: BaldiDisplaySheet_0
+  - first:
+      213: -7707511312662585191
+    second: BaldiDisplaySheet_1
+  - first:
+      213: -2400867707977576950
+    second: BaldiDisplaySheet_2
+  - first:
+      213: 5392924429506980915
+    second: BaldiDisplaySheet_3
+  - first:
+      213: 8344367176683086635
+    second: BaldiDisplaySheet_4
+  - first:
+      213: 7119058801517876411
+    second: BaldiDisplaySheet_5
+  - first:
+      213: 7992590080881102885
+    second: BaldiDisplaySheet_6
+  - first:
+      213: -3539802206281477525
+    second: BaldiDisplaySheet_7
+  - first:
+      213: -7166826436168234021
+    second: BaldiDisplaySheet_8
+  - first:
+      213: 1112982244065779786
+    second: BaldiDisplaySheet_9
+  - first:
+      213: -3502788876706958128
+    second: BaldiDisplaySheet_10
+  - first:
+      213: 4326904545912061415
+    second: BaldiDisplaySheet_11
+  - first:
+      213: -3073204711693736573
+    second: BaldiDisplaySheet_12
+  - first:
+      213: -5801267832664461302
+    second: BaldiDisplaySheet_13
+  - first:
+      213: -5093170781182308440
+    second: BaldiDisplaySheet_14
+  - first:
+      213: -7238777627620077036
+    second: BaldiDisplaySheet_15
+  - first:
+      213: -7277324601278450587
+    second: BaldiDisplaySheet_16
+  - first:
+      213: 4585927453852986025
+    second: BaldiDisplaySheet_17
+  - first:
+      213: -5360060408930285263
+    second: BaldiDisplaySheet_18
+  - first:
+      213: 3857111977307764134
+    second: BaldiDisplaySheet_19
+  - first:
+      213: -5754312967276168980
+    second: BaldiDisplaySheet_20
+  - first:
+      213: 4973104678366384746
+    second: BaldiDisplaySheet_21
+  - first:
+      213: 3378006741919210662
+    second: BaldiDisplaySheet_22
+  - first:
+      213: -9033506038992826624
+    second: BaldiDisplaySheet_23
+  - first:
+      213: -2673037292303914027
+    second: BaldiDisplaySheet_24
+  - first:
+      213: -5276019214022794717
+    second: BaldiDisplaySheet_25
+  - first:
+      213: 3502449309625207327
+    second: BaldiDisplaySheet_26
+  - first:
+      213: 599598394205312229
+    second: BaldiDisplaySheet_27
+  - first:
+      213: 2439416348671851698
+    second: BaldiDisplaySheet_28
+  - first:
+      213: -2153586899534421726
+    second: BaldiDisplaySheet_29
+  - first:
+      213: -3856902361788944800
+    second: BaldiDisplaySheet_30
+  - first:
+      213: -2854770409109657342
+    second: BaldiDisplaySheet_31
+  - first:
+      213: -5059305586118647489
+    second: BaldiDisplaySheet_32
+  - first:
+      213: -4111671336481214130
+    second: BaldiDisplaySheet_33
+  - first:
+      213: 1885214329586938165
+    second: BaldiDisplaySheet_34
+  - first:
+      213: 8652381096722593846
+    second: BaldiDisplaySheet_35
+  - first:
+      213: -6575975763086955112
+    second: BaldiDisplaySheet_36
+  - first:
+      213: 6182540224729449137
+    second: BaldiDisplaySheet_37
+  - first:
+      213: -412933021805793152
+    second: BaldiDisplaySheet_38
+  - first:
+      213: -1087859695748454410
+    second: BaldiDisplaySheet_39
+  - first:
+      213: -7217864268603516616
+    second: BaldiDisplaySheet_40
+  - first:
+      213: 7759776338105216705
+    second: BaldiDisplaySheet_41
+  - first:
+      213: -6634882900878827818
+    second: BaldiDisplaySheet_42
+  - first:
+      213: 5180713115158146795
+    second: BaldiDisplaySheet_43
+  - first:
+      213: 2644669393705667443
+    second: BaldiDisplaySheet_44
+  - first:
+      213: -7917660726189729152
+    second: BaldiDisplaySheet_45
+  - first:
+      213: 3238862439926404795
+    second: BaldiDisplaySheet_46
+  - first:
+      213: -6065494199379353275
+    second: BaldiDisplaySheet_47
+  - first:
+      213: 2950884714058507254
+    second: BaldiDisplaySheet_48
+  - first:
+      213: 2114734173156525255
+    second: BaldiDisplaySheet_49
+  - first:
+      213: 4535991962761797395
+    second: BaldiDisplaySheet_50
+  - first:
+      213: 8133729369517858436
+    second: BaldiDisplaySheet_51
+  - first:
+      213: 2231816806258356747
+    second: BaldiDisplaySheet_52
+  - first:
+      213: -231552488744165477
+    second: BaldiDisplaySheet_53
+  - first:
+      213: -5267926134882210302
+    second: BaldiDisplaySheet_54
+  - first:
+      213: 9073397402190653627
+    second: BaldiDisplaySheet_55
+  - first:
+      213: -9152288631926759511
+    second: BaldiDisplaySheet_56
+  - first:
+      213: -3656344189605745173
+    second: BaldiDisplaySheet_57
+  - first:
+      213: 9075978569833107792
+    second: BaldiDisplaySheet_58
+  - first:
+      213: -6646506760327023886
+    second: BaldiDisplaySheet_59
+  - first:
+      213: 1935373816864898913
+    second: BaldiDisplaySheet_60
+  - first:
+      213: -5580186338948868944
+    second: BaldiDisplaySheet_61
+  - first:
+      213: 6658116329327460889
+    second: BaldiDisplaySheet_62
+  - first:
+      213: 6211893228228029119
+    second: BaldiDisplaySheet_63
+  - first:
+      213: 9084878720089995590
+    second: BaldiDisplaySheet_64
+  - first:
+      213: -4516621806783940107
+    second: BaldiDisplaySheet_65
+  - first:
+      213: 6333697497794613494
+    second: BaldiDisplaySheet_66
+  - first:
+      213: -5603268853216726988
+    second: BaldiDisplaySheet_67
+  - first:
+      213: 7410996002378871457
+    second: BaldiDisplaySheet_68
+  - first:
+      213: 6037924206258061072
+    second: BaldiDisplaySheet_69
+  - first:
+      213: -2888944986351462128
+    second: BaldiDisplaySheet_70
+  - first:
+      213: 6505283249914202723
+    second: BaldiDisplaySheet_71
+  - first:
+      213: 494852505568449693
+    second: BaldiDisplaySheet_72
+  - first:
+      213: 7112868832040075200
+    second: BaldiDisplaySheet_73
+  - first:
+      213: 4588339776254879548
+    second: BaldiDisplaySheet_74
+  - first:
+      213: 8585203396077814581
+    second: BaldiDisplaySheet_75
+  - first:
+      213: 8009483947537593190
+    second: BaldiDisplaySheet_76
+  - first:
+      213: 8571204910235749595
+    second: BaldiDisplaySheet_77
+  - first:
+      213: -2534044211456520138
+    second: BaldiDisplaySheet_78
+  - first:
+      213: -8405644290505115687
+    second: BaldiDisplaySheet_79
+  - first:
+      213: -338326448064538182
+    second: BaldiDisplaySheet_80
+  - first:
+      213: 4116971309552111758
+    second: BaldiDisplaySheet_81
+  - first:
+      213: -9094283186691463090
+    second: BaldiDisplaySheet_82
+  - first:
+      213: 2662794087844514688
+    second: BaldiDisplaySheet_83
+  - first:
+      213: -2616115273001418773
+    second: BaldiDisplaySheet_84
+  - first:
+      213: 9099197174574991803
+    second: BaldiDisplaySheet_85
+  - first:
+      213: -5377905688802269966
+    second: BaldiDisplaySheet_86
+  - first:
+      213: 8372206371224627415
+    second: BaldiDisplaySheet_87
+  - first:
+      213: -7397204891188813474
+    second: BaldiDisplaySheet_88
+  - first:
+      213: -5059379223960719736
+    second: BaldiDisplaySheet_89
+  - first:
+      213: -8614389902578606296
+    second: BaldiDisplaySheet_90
+  - first:
+      213: 4347086083068214295
+    second: BaldiDisplaySheet_91
+  - first:
+      213: -3366370508461336304
+    second: BaldiDisplaySheet_92
+  - first:
+      213: 1498577435440346749
+    second: BaldiDisplaySheet_93
+  - first:
+      213: 6088765145196740728
+    second: BaldiDisplaySheet_94
+  - first:
+      213: -4835031685779398076
+    second: BaldiDisplaySheet_95
+  - first:
+      213: 5521207388950777053
+    second: BaldiDisplaySheet_96
+  - first:
+      213: 4537777429849680684
+    second: BaldiDisplaySheet_97
+  - first:
+      213: 8380414522121019889
+    second: BaldiDisplaySheet_98
+  - first:
+      213: -7712673181468231182
+    second: BaldiDisplaySheet_99
+  - first:
+      213: -3348165992578521430
+    second: BaldiDisplaySheet_100
+  - first:
+      213: 4214082066772330074
+    second: BaldiDisplaySheet_101
+  - first:
+      213: -6409397144040245968
+    second: BaldiDisplaySheet_102
+  - first:
+      213: 6772316110156552073
+    second: BaldiDisplaySheet_103
+  - first:
+      213: 3760564848035152739
+    second: BaldiDisplaySheet_104
+  - first:
+      213: -3742123508587904819
+    second: BaldiDisplaySheet_105
+  - first:
+      213: -6193166816156579492
+    second: BaldiDisplaySheet_106
+  - first:
+      213: 383856102125910
+    second: BaldiDisplaySheet_107
+  - first:
+      213: 3831336573863158417
+    second: BaldiDisplaySheet_108
+  - first:
+      213: -6924908628618713133
+    second: BaldiDisplaySheet_109
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Windows Store Apps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BaldiDisplaySheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49a3b650d4b7d5af0800000000000000
+      internalID: -406032820659864940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaldiDisplaySheet_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 990217a1c4b690590800000000000000
+      internalID: -7707511312662585191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaldiDisplaySheet_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0e4a493a876eaed0800000000000000
+      internalID: -2400867707977576950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaldiDisplaySheet_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33c2a49123487da40800000000000000
+      internalID: 5392924429506980915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaldiDisplaySheet_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b23ef91acb52dc370800000000000000
+      internalID: 8344367176683086635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaldiDisplaySheet_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb45797f24afbc260800000000000000
+      internalID: 7119058801517876411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaldiDisplaySheet_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5209a3ef4526bee60800000000000000
+      internalID: 7992590080881102885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaldiDisplaySheet_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b62d277e5a810eec0800000000000000
+      internalID: -3539802206281477525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaldiDisplaySheet_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdb4059e3515a8c90800000000000000
+      internalID: -7166826436168234021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaldiDisplaySheet_9
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a40abd2447b127f00800000000000000
+      internalID: 1112982244065779786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaldiDisplaySheet_10
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d431b04318936fc0800000000000000
+      internalID: -3502788876706958128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaldiDisplaySheet_11
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ed7c1472c04c0c30800000000000000
+      internalID: 4326904545912061415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaldiDisplaySheet_12
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3852075e898c955d0800000000000000
+      internalID: -3073204711693736573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaldiDisplaySheet_13
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a00722384a1cd7fa0800000000000000
+      internalID: -5801267832664461302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaldiDisplaySheet_14
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8afca37c82c6159b0800000000000000
+      internalID: -5093170781182308440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaldiDisplaySheet_15
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41219a1b912ba8b90800000000000000
+      internalID: -7238777627620077036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaldiDisplaySheet_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 564369105dfb10b90800000000000000
+      internalID: -7277324601278450587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaldiDisplaySheet_17
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9aa6e94d8bc74af30800000000000000
+      internalID: 4585927453852986025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaldiDisplaySheet_18
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1394317f47d3d95b0800000000000000
+      internalID: -5360060408930285263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaldiDisplaySheet_19
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a5755258e6378530800000000000000
+      internalID: 3857111977307764134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaldiDisplaySheet_20
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce8741b08d29420b0800000000000000
+      internalID: -5754312967276168980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaldiDisplaySheet_21
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a629cd83b54040540800000000000000
+      internalID: 4973104678366384746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaldiDisplaySheet_22
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ac18fcfb3711ee20800000000000000
+      internalID: 3378006741919210662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaldiDisplaySheet_23
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00f8c7d7e1a82a280800000000000000
+      internalID: -9033506038992826624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaldiDisplaySheet_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5db6ad8beb677ead0800000000000000
+      internalID: -2673037292303914027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BaldiDisplaySheet_25
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32229087a70d7c6b0800000000000000
+      internalID: -5276019214022794717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: c817ae66fd34f4c42a1f09ebfe5c2934
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      BaldiDisplaySheet_0: -406032820659864940
+      BaldiDisplaySheet_1: -7707511312662585191
+      BaldiDisplaySheet_10: -3502788876706958128
+      BaldiDisplaySheet_11: 4326904545912061415
+      BaldiDisplaySheet_12: -3073204711693736573
+      BaldiDisplaySheet_13: -5801267832664461302
+      BaldiDisplaySheet_14: -5093170781182308440
+      BaldiDisplaySheet_15: -7238777627620077036
+      BaldiDisplaySheet_16: -7277324601278450587
+      BaldiDisplaySheet_17: 4585927453852986025
+      BaldiDisplaySheet_18: -5360060408930285263
+      BaldiDisplaySheet_19: 3857111977307764134
+      BaldiDisplaySheet_2: -2400867707977576950
+      BaldiDisplaySheet_20: -5754312967276168980
+      BaldiDisplaySheet_21: 4973104678366384746
+      BaldiDisplaySheet_22: 3378006741919210662
+      BaldiDisplaySheet_23: -9033506038992826624
+      BaldiDisplaySheet_24: -2673037292303914027
+      BaldiDisplaySheet_25: -5276019214022794717
+      BaldiDisplaySheet_3: 5392924429506980915
+      BaldiDisplaySheet_4: 8344367176683086635
+      BaldiDisplaySheet_5: 7119058801517876411
+      BaldiDisplaySheet_6: 7992590080881102885
+      BaldiDisplaySheet_7: -3539802206281477525
+      BaldiDisplaySheet_8: -7166826436168234021
+      BaldiDisplaySheet_9: 1112982244065779786
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

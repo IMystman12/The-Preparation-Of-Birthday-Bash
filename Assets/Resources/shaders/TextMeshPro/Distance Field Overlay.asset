@@ -1,0 +1,2365 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!48 &4800000
+Shader:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: TextMeshPro/Distance Field Overlay
+  serializedVersion: 2
+  m_ParsedForm:
+    m_PropInfo:
+      m_Props:
+      - m_Name: _FaceTex
+        m_Description: Face Texture
+        m_Attributes: []
+        m_Type: 4
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: 0
+        m_DefValue[2]: 0
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: white
+          m_TexDim: 2
+      - m_Name: _FaceUVSpeedX
+        m_Description: Face UV Speed X
+        m_Attributes: []
+        m_Type: 3
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: -5
+        m_DefValue[2]: 5
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _FaceUVSpeedY
+        m_Description: Face UV Speed Y
+        m_Attributes: []
+        m_Type: 3
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: -5
+        m_DefValue[2]: 5
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _FaceColor
+        m_Description: Face Color
+        m_Attributes: []
+        m_Type: 0
+        m_Flags: 0
+        m_DefValue[0]: 1
+        m_DefValue[1]: 1
+        m_DefValue[2]: 1
+        m_DefValue[3]: 1
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _FaceDilate
+        m_Description: Face Dilate
+        m_Attributes: []
+        m_Type: 3
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: -1
+        m_DefValue[2]: 1
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _OutlineColor
+        m_Description: Outline Color
+        m_Attributes: []
+        m_Type: 0
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: 0
+        m_DefValue[2]: 0
+        m_DefValue[3]: 1
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _OutlineTex
+        m_Description: Outline Texture
+        m_Attributes: []
+        m_Type: 4
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: 0
+        m_DefValue[2]: 0
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: white
+          m_TexDim: 2
+      - m_Name: _OutlineUVSpeedX
+        m_Description: Outline UV Speed X
+        m_Attributes: []
+        m_Type: 3
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: -5
+        m_DefValue[2]: 5
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _OutlineUVSpeedY
+        m_Description: Outline UV Speed Y
+        m_Attributes: []
+        m_Type: 3
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: -5
+        m_DefValue[2]: 5
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _OutlineWidth
+        m_Description: Outline Thickness
+        m_Attributes: []
+        m_Type: 3
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: 0
+        m_DefValue[2]: 1
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _OutlineSoftness
+        m_Description: Outline Softness
+        m_Attributes: []
+        m_Type: 3
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: 0
+        m_DefValue[2]: 1
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _Bevel
+        m_Description: Bevel
+        m_Attributes: []
+        m_Type: 3
+        m_Flags: 0
+        m_DefValue[0]: 0.5
+        m_DefValue[1]: 0
+        m_DefValue[2]: 1
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _BevelOffset
+        m_Description: Bevel Offset
+        m_Attributes: []
+        m_Type: 3
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: -0.5
+        m_DefValue[2]: 0.5
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _BevelWidth
+        m_Description: Bevel Width
+        m_Attributes: []
+        m_Type: 3
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: -0.5
+        m_DefValue[2]: 0.5
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _BevelClamp
+        m_Description: Bevel Clamp
+        m_Attributes: []
+        m_Type: 3
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: 0
+        m_DefValue[2]: 1
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _BevelRoundness
+        m_Description: Bevel Roundness
+        m_Attributes: []
+        m_Type: 3
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: 0
+        m_DefValue[2]: 1
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _LightAngle
+        m_Description: Light Angle
+        m_Attributes: []
+        m_Type: 3
+        m_Flags: 0
+        m_DefValue[0]: 3.1416
+        m_DefValue[1]: 0
+        m_DefValue[2]: 6.2831855
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _SpecularColor
+        m_Description: Specular
+        m_Attributes: []
+        m_Type: 0
+        m_Flags: 0
+        m_DefValue[0]: 1
+        m_DefValue[1]: 1
+        m_DefValue[2]: 1
+        m_DefValue[3]: 1
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _SpecularPower
+        m_Description: Specular
+        m_Attributes: []
+        m_Type: 3
+        m_Flags: 0
+        m_DefValue[0]: 2
+        m_DefValue[1]: 0
+        m_DefValue[2]: 4
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _Reflectivity
+        m_Description: Reflectivity
+        m_Attributes: []
+        m_Type: 3
+        m_Flags: 0
+        m_DefValue[0]: 10
+        m_DefValue[1]: 5
+        m_DefValue[2]: 15
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _Diffuse
+        m_Description: Diffuse
+        m_Attributes: []
+        m_Type: 3
+        m_Flags: 0
+        m_DefValue[0]: 0.5
+        m_DefValue[1]: 0
+        m_DefValue[2]: 1
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _Ambient
+        m_Description: Ambient
+        m_Attributes: []
+        m_Type: 3
+        m_Flags: 0
+        m_DefValue[0]: 0.5
+        m_DefValue[1]: 1
+        m_DefValue[2]: 0
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _BumpMap
+        m_Description: Normal map
+        m_Attributes: []
+        m_Type: 4
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: 0
+        m_DefValue[2]: 0
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: bump
+          m_TexDim: 2
+      - m_Name: _BumpOutline
+        m_Description: Bump Outline
+        m_Attributes: []
+        m_Type: 3
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: 0
+        m_DefValue[2]: 1
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _BumpFace
+        m_Description: Bump Face
+        m_Attributes: []
+        m_Type: 3
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: 0
+        m_DefValue[2]: 1
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _ReflectFaceColor
+        m_Description: Reflection Color
+        m_Attributes: []
+        m_Type: 0
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: 0
+        m_DefValue[2]: 0
+        m_DefValue[3]: 1
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _ReflectOutlineColor
+        m_Description: Reflection Color
+        m_Attributes: []
+        m_Type: 0
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: 0
+        m_DefValue[2]: 0
+        m_DefValue[3]: 1
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _Cube
+        m_Description: Reflection Cubemap
+        m_Attributes: []
+        m_Type: 4
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: 0
+        m_DefValue[2]: 0
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: black
+          m_TexDim: 4
+      - m_Name: _EnvMatrixRotation
+        m_Description: Texture Rotation
+        m_Attributes: []
+        m_Type: 1
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: 0
+        m_DefValue[2]: 0
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _UnderlayColor
+        m_Description: Border Color
+        m_Attributes: []
+        m_Type: 0
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: 0
+        m_DefValue[2]: 0
+        m_DefValue[3]: 0.5
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _UnderlayOffsetX
+        m_Description: Border OffsetX
+        m_Attributes: []
+        m_Type: 3
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: -1
+        m_DefValue[2]: 1
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _UnderlayOffsetY
+        m_Description: Border OffsetY
+        m_Attributes: []
+        m_Type: 3
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: -1
+        m_DefValue[2]: 1
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _UnderlayDilate
+        m_Description: Border Dilate
+        m_Attributes: []
+        m_Type: 3
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: -1
+        m_DefValue[2]: 1
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _UnderlaySoftness
+        m_Description: Border Softness
+        m_Attributes: []
+        m_Type: 3
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: 0
+        m_DefValue[2]: 1
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _GlowColor
+        m_Description: Color
+        m_Attributes: []
+        m_Type: 0
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: 1
+        m_DefValue[2]: 0
+        m_DefValue[3]: 0.5
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _GlowOffset
+        m_Description: Offset
+        m_Attributes: []
+        m_Type: 3
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: -1
+        m_DefValue[2]: 1
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _GlowInner
+        m_Description: Inner
+        m_Attributes: []
+        m_Type: 3
+        m_Flags: 0
+        m_DefValue[0]: 0.05
+        m_DefValue[1]: 0
+        m_DefValue[2]: 1
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _GlowOuter
+        m_Description: Outer
+        m_Attributes: []
+        m_Type: 3
+        m_Flags: 0
+        m_DefValue[0]: 0.05
+        m_DefValue[1]: 0
+        m_DefValue[2]: 1
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _GlowPower
+        m_Description: Falloff
+        m_Attributes: []
+        m_Type: 3
+        m_Flags: 0
+        m_DefValue[0]: 0.75
+        m_DefValue[1]: 1
+        m_DefValue[2]: 0
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _WeightNormal
+        m_Description: Weight Normal
+        m_Attributes: []
+        m_Type: 2
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: 0
+        m_DefValue[2]: 0
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _WeightBold
+        m_Description: Weight Bold
+        m_Attributes: []
+        m_Type: 2
+        m_Flags: 0
+        m_DefValue[0]: 0.5
+        m_DefValue[1]: 0
+        m_DefValue[2]: 0
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _ShaderFlags
+        m_Description: Flags
+        m_Attributes: []
+        m_Type: 2
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: 0
+        m_DefValue[2]: 0
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _ScaleRatioA
+        m_Description: Scale RatioA
+        m_Attributes: []
+        m_Type: 2
+        m_Flags: 0
+        m_DefValue[0]: 1
+        m_DefValue[1]: 0
+        m_DefValue[2]: 0
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _ScaleRatioB
+        m_Description: Scale RatioB
+        m_Attributes: []
+        m_Type: 2
+        m_Flags: 0
+        m_DefValue[0]: 1
+        m_DefValue[1]: 0
+        m_DefValue[2]: 0
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _ScaleRatioC
+        m_Description: Scale RatioC
+        m_Attributes: []
+        m_Type: 2
+        m_Flags: 0
+        m_DefValue[0]: 1
+        m_DefValue[1]: 0
+        m_DefValue[2]: 0
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _MainTex
+        m_Description: Font Atlas
+        m_Attributes: []
+        m_Type: 4
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: 0
+        m_DefValue[2]: 0
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: white
+          m_TexDim: 2
+      - m_Name: _TextureWidth
+        m_Description: Texture Width
+        m_Attributes: []
+        m_Type: 2
+        m_Flags: 0
+        m_DefValue[0]: 512
+        m_DefValue[1]: 0
+        m_DefValue[2]: 0
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _TextureHeight
+        m_Description: Texture Height
+        m_Attributes: []
+        m_Type: 2
+        m_Flags: 0
+        m_DefValue[0]: 512
+        m_DefValue[1]: 0
+        m_DefValue[2]: 0
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _GradientScale
+        m_Description: Gradient Scale
+        m_Attributes: []
+        m_Type: 2
+        m_Flags: 0
+        m_DefValue[0]: 5
+        m_DefValue[1]: 0
+        m_DefValue[2]: 0
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _ScaleX
+        m_Description: Scale X
+        m_Attributes: []
+        m_Type: 2
+        m_Flags: 0
+        m_DefValue[0]: 1
+        m_DefValue[1]: 0
+        m_DefValue[2]: 0
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _ScaleY
+        m_Description: Scale Y
+        m_Attributes: []
+        m_Type: 2
+        m_Flags: 0
+        m_DefValue[0]: 1
+        m_DefValue[1]: 0
+        m_DefValue[2]: 0
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _PerspectiveFilter
+        m_Description: Perspective Correction
+        m_Attributes: []
+        m_Type: 3
+        m_Flags: 0
+        m_DefValue[0]: 0.875
+        m_DefValue[1]: 0
+        m_DefValue[2]: 1
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _VertexOffsetX
+        m_Description: Vertex OffsetX
+        m_Attributes: []
+        m_Type: 2
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: 0
+        m_DefValue[2]: 0
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _VertexOffsetY
+        m_Description: Vertex OffsetY
+        m_Attributes: []
+        m_Type: 2
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: 0
+        m_DefValue[2]: 0
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _MaskCoord
+        m_Description: Mask Coordinates
+        m_Attributes: []
+        m_Type: 1
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: 0
+        m_DefValue[2]: 32767
+        m_DefValue[3]: 32767
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _ClipRect
+        m_Description: Clip Rect
+        m_Attributes: []
+        m_Type: 1
+        m_Flags: 0
+        m_DefValue[0]: -32767
+        m_DefValue[1]: -32767
+        m_DefValue[2]: 32767
+        m_DefValue[3]: 32767
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _MaskSoftnessX
+        m_Description: Mask SoftnessX
+        m_Attributes: []
+        m_Type: 2
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: 0
+        m_DefValue[2]: 0
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _MaskSoftnessY
+        m_Description: Mask SoftnessY
+        m_Attributes: []
+        m_Type: 2
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: 0
+        m_DefValue[2]: 0
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _StencilComp
+        m_Description: Stencil Comparison
+        m_Attributes: []
+        m_Type: 2
+        m_Flags: 0
+        m_DefValue[0]: 8
+        m_DefValue[1]: 0
+        m_DefValue[2]: 0
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _Stencil
+        m_Description: Stencil ID
+        m_Attributes: []
+        m_Type: 2
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: 0
+        m_DefValue[2]: 0
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _StencilOp
+        m_Description: Stencil Operation
+        m_Attributes: []
+        m_Type: 2
+        m_Flags: 0
+        m_DefValue[0]: 0
+        m_DefValue[1]: 0
+        m_DefValue[2]: 0
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _StencilWriteMask
+        m_Description: Stencil Write Mask
+        m_Attributes: []
+        m_Type: 2
+        m_Flags: 0
+        m_DefValue[0]: 255
+        m_DefValue[1]: 0
+        m_DefValue[2]: 0
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _StencilReadMask
+        m_Description: Stencil Read Mask
+        m_Attributes: []
+        m_Type: 2
+        m_Flags: 0
+        m_DefValue[0]: 255
+        m_DefValue[1]: 0
+        m_DefValue[2]: 0
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+      - m_Name: _ColorMask
+        m_Description: Color Mask
+        m_Attributes: []
+        m_Type: 2
+        m_Flags: 0
+        m_DefValue[0]: 15
+        m_DefValue[1]: 0
+        m_DefValue[2]: 0
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName: 
+          m_TexDim: 1
+    m_SubShaders:
+    - m_Passes:
+      - m_EditorDataHash: []
+        m_Platforms: 
+        m_LocalKeywordMask: 
+        m_GlobalKeywordMask: 
+        m_NameIndices:
+          : 0
+        m_Type: 0
+        m_State:
+          serializedVersion: 2
+          m_Name: 
+          rtBlend0:
+            srcBlend:
+              val: 1
+              name: <noninit>
+            destBlend:
+              val: 10
+              name: <noninit>
+            srcBlendAlpha:
+              val: 1
+              name: <noninit>
+            destBlendAlpha:
+              val: 10
+              name: <noninit>
+            blendOp:
+              val: 0
+              name: <noninit>
+            blendOpAlpha:
+              val: 0
+              name: <noninit>
+            colMask:
+              val: 0
+              name: _ColorMask
+          rtBlend1:
+            srcBlend:
+              val: 1
+              name: <noninit>
+            destBlend:
+              val: 0
+              name: <noninit>
+            srcBlendAlpha:
+              val: 1
+              name: <noninit>
+            destBlendAlpha:
+              val: 0
+              name: <noninit>
+            blendOp:
+              val: 0
+              name: <noninit>
+            blendOpAlpha:
+              val: 0
+              name: <noninit>
+            colMask:
+              val: 15
+              name: <noninit>
+          rtBlend2:
+            srcBlend:
+              val: 1
+              name: <noninit>
+            destBlend:
+              val: 0
+              name: <noninit>
+            srcBlendAlpha:
+              val: 1
+              name: <noninit>
+            destBlendAlpha:
+              val: 0
+              name: <noninit>
+            blendOp:
+              val: 0
+              name: <noninit>
+            blendOpAlpha:
+              val: 0
+              name: <noninit>
+            colMask:
+              val: 15
+              name: <noninit>
+          rtBlend3:
+            srcBlend:
+              val: 1
+              name: <noninit>
+            destBlend:
+              val: 0
+              name: <noninit>
+            srcBlendAlpha:
+              val: 1
+              name: <noninit>
+            destBlendAlpha:
+              val: 0
+              name: <noninit>
+            blendOp:
+              val: 0
+              name: <noninit>
+            blendOpAlpha:
+              val: 0
+              name: <noninit>
+            colMask:
+              val: 15
+              name: <noninit>
+          rtBlend4:
+            srcBlend:
+              val: 1
+              name: <noninit>
+            destBlend:
+              val: 0
+              name: <noninit>
+            srcBlendAlpha:
+              val: 1
+              name: <noninit>
+            destBlendAlpha:
+              val: 0
+              name: <noninit>
+            blendOp:
+              val: 0
+              name: <noninit>
+            blendOpAlpha:
+              val: 0
+              name: <noninit>
+            colMask:
+              val: 15
+              name: <noninit>
+          rtBlend5:
+            srcBlend:
+              val: 1
+              name: <noninit>
+            destBlend:
+              val: 0
+              name: <noninit>
+            srcBlendAlpha:
+              val: 1
+              name: <noninit>
+            destBlendAlpha:
+              val: 0
+              name: <noninit>
+            blendOp:
+              val: 0
+              name: <noninit>
+            blendOpAlpha:
+              val: 0
+              name: <noninit>
+            colMask:
+              val: 15
+              name: <noninit>
+          rtBlend6:
+            srcBlend:
+              val: 1
+              name: <noninit>
+            destBlend:
+              val: 0
+              name: <noninit>
+            srcBlendAlpha:
+              val: 1
+              name: <noninit>
+            destBlendAlpha:
+              val: 0
+              name: <noninit>
+            blendOp:
+              val: 0
+              name: <noninit>
+            blendOpAlpha:
+              val: 0
+              name: <noninit>
+            colMask:
+              val: 15
+              name: <noninit>
+          rtBlend7:
+            srcBlend:
+              val: 1
+              name: <noninit>
+            destBlend:
+              val: 0
+              name: <noninit>
+            srcBlendAlpha:
+              val: 1
+              name: <noninit>
+            destBlendAlpha:
+              val: 0
+              name: <noninit>
+            blendOp:
+              val: 0
+              name: <noninit>
+            blendOpAlpha:
+              val: 0
+              name: <noninit>
+            colMask:
+              val: 15
+              name: <noninit>
+          rtSeparateBlend: 0
+          zClip:
+            val: 1
+            name: <noninit>
+          zTest:
+            val: 8
+            name: <noninit>
+          zWrite:
+            val: 0
+            name: <noninit>
+          culling:
+            val: 0
+            name: _CullMode
+          conservative:
+            val: 0
+            name: <noninit>
+          offsetFactor:
+            val: 0
+            name: <noninit>
+          offsetUnits:
+            val: 0
+            name: <noninit>
+          alphaToMask:
+            val: 0
+            name: <noninit>
+          stencilOp:
+            pass:
+              val: 0
+              name: _StencilOp
+            fail:
+              val: 0
+              name: <noninit>
+            zFail:
+              val: 0
+              name: <noninit>
+            comp:
+              val: 0
+              name: _StencilComp
+          stencilOpFront:
+            pass:
+              val: 0
+              name: <noninit>
+            fail:
+              val: 0
+              name: <noninit>
+            zFail:
+              val: 0
+              name: <noninit>
+            comp:
+              val: 8
+              name: <noninit>
+          stencilOpBack:
+            pass:
+              val: 0
+              name: <noninit>
+            fail:
+              val: 0
+              name: <noninit>
+            zFail:
+              val: 0
+              name: <noninit>
+            comp:
+              val: 8
+              name: <noninit>
+          stencilReadMask:
+            val: 0
+            name: _StencilReadMask
+          stencilWriteMask:
+            val: 0
+            name: _StencilWriteMask
+          stencilRef:
+            val: 0
+            name: _Stencil
+          fogStart:
+            val: 0
+            name: unity_FogStart
+          fogEnd:
+            val: 0
+            name: unity_FogEnd
+          fogDensity:
+            val: 0
+            name: unity_FogDensity
+          fogColor:
+            x:
+              val: 0
+              name: <noninit>
+            y:
+              val: 0
+              name: <noninit>
+            z:
+              val: 0
+              name: <noninit>
+            w:
+              val: 0
+              name: <noninit>
+            name: unity_FogColor
+          fogMode: 0
+          gpuProgramID: 13897
+          m_Tags:
+            tags:
+              IGNOREPROJECTOR: true
+              QUEUE: Overlay
+              RenderType: Transparent
+          m_LOD: 0
+          lighting: 0
+        m_ProgramMask: 6
+        progVertex:
+          m_SubPrograms:
+          - serializedVersion: 4
+            m_BlobIndex: 0
+            m_Channels:
+              m_Channels:
+              - source: 0
+                target: 0
+              - source: 1
+                target: 1
+              - source: 3
+                target: 3
+              - source: 4
+                target: 5
+              - source: 5
+                target: 6
+              m_SourceMap: 59
+            m_GlobalKeywordIndices: 
+            m_LocalKeywordIndices: 
+            m_ShaderHardwareTier: 3
+            m_GpuProgramType: 15
+            m_Parameters:
+              m_VectorParams: []
+              m_MatrixParams: []
+              m_TextureParams: []
+              m_BufferParams: []
+              m_ConstantBuffers:
+              - serializedVersion: 2
+                m_NameIndex: 0
+                m_MatrixParams:
+                - m_NameIndex: 0
+                  m_Index: 176
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_RowCount: 4
+                m_VectorParams:
+                - m_NameIndex: 0
+                  m_Index: 64
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 68
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 96
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 356
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 360
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 364
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 376
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 380
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 416
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 4
+                - m_NameIndex: 0
+                  m_Index: 432
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 436
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 448
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 452
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 456
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 460
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 464
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 4
+                - m_NameIndex: 0
+                  m_Index: 480
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 4
+                m_StructParams: []
+                m_Size: 496
+                m_IsPartialCB: 0
+              - serializedVersion: 2
+                m_NameIndex: 0
+                m_MatrixParams: []
+                m_VectorParams:
+                - m_NameIndex: 0
+                  m_Index: 64
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 3
+                - m_NameIndex: 0
+                  m_Index: 96
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 4
+                m_StructParams: []
+                m_Size: 144
+                m_IsPartialCB: 0
+              - serializedVersion: 2
+                m_NameIndex: 0
+                m_MatrixParams:
+                - m_NameIndex: 0
+                  m_Index: 0
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_RowCount: 4
+                - m_NameIndex: 0
+                  m_Index: 64
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_RowCount: 4
+                m_VectorParams: []
+                m_StructParams: []
+                m_Size: 160
+                m_IsPartialCB: 0
+              - serializedVersion: 2
+                m_NameIndex: 0
+                m_MatrixParams:
+                - m_NameIndex: 0
+                  m_Index: 80
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_RowCount: 4
+                - m_NameIndex: 0
+                  m_Index: 272
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_RowCount: 4
+                m_VectorParams: []
+                m_StructParams: []
+                m_Size: 368
+                m_IsPartialCB: 0
+              m_ConstantBufferBindings:
+              - m_NameIndex: 0
+                m_Index: 0
+                m_ArraySize: 1
+              - m_NameIndex: 0
+                m_Index: 1
+                m_ArraySize: 1
+              - m_NameIndex: 0
+                m_Index: 2
+                m_ArraySize: 1
+              - m_NameIndex: 0
+                m_Index: 3
+                m_ArraySize: 1
+              m_UAVParams: []
+              m_Samplers: []
+            m_ShaderRequirements: 227
+          - serializedVersion: 4
+            m_BlobIndex: 1
+            m_Channels:
+              m_Channels:
+              - source: 0
+                target: 0
+              - source: 1
+                target: 1
+              - source: 3
+                target: 3
+              - source: 4
+                target: 5
+              - source: 5
+                target: 6
+              m_SourceMap: 59
+            m_GlobalKeywordIndices: 
+            m_LocalKeywordIndices: 
+            m_ShaderHardwareTier: 3
+            m_GpuProgramType: 15
+            m_Parameters:
+              m_VectorParams: []
+              m_MatrixParams: []
+              m_TextureParams: []
+              m_BufferParams: []
+              m_ConstantBuffers:
+              - serializedVersion: 2
+                m_NameIndex: 0
+                m_MatrixParams:
+                - m_NameIndex: 0
+                  m_Index: 176
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_RowCount: 4
+                m_VectorParams:
+                - m_NameIndex: 0
+                  m_Index: 64
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 68
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 96
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 356
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 360
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 364
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 376
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 380
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 416
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 4
+                - m_NameIndex: 0
+                  m_Index: 432
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 436
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 448
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 452
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 456
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 460
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 464
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 4
+                - m_NameIndex: 0
+                  m_Index: 480
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 4
+                m_StructParams: []
+                m_Size: 496
+                m_IsPartialCB: 0
+              - serializedVersion: 2
+                m_NameIndex: 0
+                m_MatrixParams: []
+                m_VectorParams:
+                - m_NameIndex: 0
+                  m_Index: 64
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 3
+                - m_NameIndex: 0
+                  m_Index: 96
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 4
+                m_StructParams: []
+                m_Size: 144
+                m_IsPartialCB: 0
+              - serializedVersion: 2
+                m_NameIndex: 0
+                m_MatrixParams:
+                - m_NameIndex: 0
+                  m_Index: 0
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_RowCount: 4
+                - m_NameIndex: 0
+                  m_Index: 64
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_RowCount: 4
+                m_VectorParams: []
+                m_StructParams: []
+                m_Size: 160
+                m_IsPartialCB: 0
+              - serializedVersion: 2
+                m_NameIndex: 0
+                m_MatrixParams:
+                - m_NameIndex: 0
+                  m_Index: 80
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_RowCount: 4
+                - m_NameIndex: 0
+                  m_Index: 272
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_RowCount: 4
+                m_VectorParams: []
+                m_StructParams: []
+                m_Size: 368
+                m_IsPartialCB: 0
+              m_ConstantBufferBindings:
+              - m_NameIndex: 0
+                m_Index: 0
+                m_ArraySize: 1
+              - m_NameIndex: 0
+                m_Index: 1
+                m_ArraySize: 1
+              - m_NameIndex: 0
+                m_Index: 2
+                m_ArraySize: 1
+              - m_NameIndex: 0
+                m_Index: 3
+                m_ArraySize: 1
+              m_UAVParams: []
+              m_Samplers: []
+            m_ShaderRequirements: 227
+          - serializedVersion: 4
+            m_BlobIndex: 2
+            m_Channels:
+              m_Channels:
+              - source: 0
+                target: 0
+              - source: 1
+                target: 1
+              - source: 3
+                target: 3
+              - source: 4
+                target: 5
+              - source: 5
+                target: 6
+              m_SourceMap: 59
+            m_GlobalKeywordIndices: 
+            m_LocalKeywordIndices: 
+            m_ShaderHardwareTier: 3
+            m_GpuProgramType: 15
+            m_Parameters:
+              m_VectorParams: []
+              m_MatrixParams: []
+              m_TextureParams: []
+              m_BufferParams: []
+              m_ConstantBuffers:
+              - serializedVersion: 2
+                m_NameIndex: 0
+                m_MatrixParams:
+                - m_NameIndex: 0
+                  m_Index: 176
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_RowCount: 4
+                m_VectorParams:
+                - m_NameIndex: 0
+                  m_Index: 64
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 68
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 96
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 356
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 360
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 364
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 376
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 380
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 416
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 4
+                - m_NameIndex: 0
+                  m_Index: 432
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 436
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 448
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 452
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 456
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 460
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 464
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 4
+                - m_NameIndex: 0
+                  m_Index: 480
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 4
+                m_StructParams: []
+                m_Size: 496
+                m_IsPartialCB: 0
+              - serializedVersion: 2
+                m_NameIndex: 0
+                m_MatrixParams: []
+                m_VectorParams:
+                - m_NameIndex: 0
+                  m_Index: 64
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 3
+                - m_NameIndex: 0
+                  m_Index: 96
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 4
+                m_StructParams: []
+                m_Size: 144
+                m_IsPartialCB: 0
+              - serializedVersion: 2
+                m_NameIndex: 0
+                m_MatrixParams:
+                - m_NameIndex: 0
+                  m_Index: 0
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_RowCount: 4
+                - m_NameIndex: 0
+                  m_Index: 64
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_RowCount: 4
+                m_VectorParams: []
+                m_StructParams: []
+                m_Size: 160
+                m_IsPartialCB: 0
+              - serializedVersion: 2
+                m_NameIndex: 0
+                m_MatrixParams:
+                - m_NameIndex: 0
+                  m_Index: 80
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_RowCount: 4
+                - m_NameIndex: 0
+                  m_Index: 272
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_RowCount: 4
+                m_VectorParams: []
+                m_StructParams: []
+                m_Size: 368
+                m_IsPartialCB: 0
+              m_ConstantBufferBindings:
+              - m_NameIndex: 0
+                m_Index: 0
+                m_ArraySize: 1
+              - m_NameIndex: 0
+                m_Index: 1
+                m_ArraySize: 1
+              - m_NameIndex: 0
+                m_Index: 2
+                m_ArraySize: 1
+              - m_NameIndex: 0
+                m_Index: 3
+                m_ArraySize: 1
+              m_UAVParams: []
+              m_Samplers: []
+            m_ShaderRequirements: 227
+          - serializedVersion: 4
+            m_BlobIndex: 3
+            m_Channels:
+              m_Channels:
+              - source: 0
+                target: 0
+              - source: 1
+                target: 1
+              - source: 3
+                target: 3
+              - source: 4
+                target: 5
+              - source: 5
+                target: 6
+              m_SourceMap: 59
+            m_GlobalKeywordIndices: 
+            m_LocalKeywordIndices: 
+            m_ShaderHardwareTier: 3
+            m_GpuProgramType: 15
+            m_Parameters:
+              m_VectorParams: []
+              m_MatrixParams: []
+              m_TextureParams: []
+              m_BufferParams: []
+              m_ConstantBuffers:
+              - serializedVersion: 2
+                m_NameIndex: 0
+                m_MatrixParams:
+                - m_NameIndex: 0
+                  m_Index: 176
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_RowCount: 4
+                m_VectorParams:
+                - m_NameIndex: 0
+                  m_Index: 64
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 68
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 96
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 356
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 360
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 364
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 376
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 380
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 416
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 4
+                - m_NameIndex: 0
+                  m_Index: 432
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 436
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 448
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 452
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 456
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 460
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 464
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 4
+                - m_NameIndex: 0
+                  m_Index: 480
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 4
+                m_StructParams: []
+                m_Size: 496
+                m_IsPartialCB: 0
+              - serializedVersion: 2
+                m_NameIndex: 0
+                m_MatrixParams: []
+                m_VectorParams:
+                - m_NameIndex: 0
+                  m_Index: 64
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 3
+                - m_NameIndex: 0
+                  m_Index: 96
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 4
+                m_StructParams: []
+                m_Size: 144
+                m_IsPartialCB: 0
+              - serializedVersion: 2
+                m_NameIndex: 0
+                m_MatrixParams:
+                - m_NameIndex: 0
+                  m_Index: 0
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_RowCount: 4
+                - m_NameIndex: 0
+                  m_Index: 64
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_RowCount: 4
+                m_VectorParams: []
+                m_StructParams: []
+                m_Size: 160
+                m_IsPartialCB: 0
+              - serializedVersion: 2
+                m_NameIndex: 0
+                m_MatrixParams:
+                - m_NameIndex: 0
+                  m_Index: 80
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_RowCount: 4
+                - m_NameIndex: 0
+                  m_Index: 272
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_RowCount: 4
+                m_VectorParams: []
+                m_StructParams: []
+                m_Size: 368
+                m_IsPartialCB: 0
+              m_ConstantBufferBindings:
+              - m_NameIndex: 0
+                m_Index: 0
+                m_ArraySize: 1
+              - m_NameIndex: 0
+                m_Index: 1
+                m_ArraySize: 1
+              - m_NameIndex: 0
+                m_Index: 2
+                m_ArraySize: 1
+              - m_NameIndex: 0
+                m_Index: 3
+                m_ArraySize: 1
+              m_UAVParams: []
+              m_Samplers: []
+            m_ShaderRequirements: 227
+          m_CommonParameters:
+            m_VectorParams: []
+            m_MatrixParams: []
+            m_TextureParams: []
+            m_BufferParams: []
+            m_ConstantBuffers: []
+            m_ConstantBufferBindings: []
+            m_UAVParams: []
+            m_Samplers: []
+        progFragment:
+          m_SubPrograms:
+          - serializedVersion: 4
+            m_BlobIndex: 4
+            m_Channels:
+              m_Channels: []
+              m_SourceMap: 0
+            m_GlobalKeywordIndices: 
+            m_LocalKeywordIndices: 
+            m_ShaderHardwareTier: 3
+            m_GpuProgramType: 17
+            m_Parameters:
+              m_VectorParams: []
+              m_MatrixParams: []
+              m_TextureParams:
+              - m_NameIndex: 0
+                m_Index: 0
+                m_SamplerIndex: 2
+                m_MultiSampled: 0
+                m_Dim: 2
+              - m_NameIndex: 0
+                m_Index: 1
+                m_SamplerIndex: 0
+                m_MultiSampled: 0
+                m_Dim: 2
+              - m_NameIndex: 0
+                m_Index: 2
+                m_SamplerIndex: 1
+                m_MultiSampled: 0
+                m_Dim: 2
+              m_BufferParams: []
+              m_ConstantBuffers:
+              - serializedVersion: 2
+                m_NameIndex: 0
+                m_MatrixParams: []
+                m_VectorParams:
+                - m_NameIndex: 0
+                  m_Index: 32
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 36
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 48
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 4
+                - m_NameIndex: 0
+                  m_Index: 68
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 72
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 76
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 80
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 4
+                - m_NameIndex: 0
+                  m_Index: 96
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 364
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                m_StructParams: []
+                m_Size: 496
+                m_IsPartialCB: 0
+              - serializedVersion: 2
+                m_NameIndex: 0
+                m_MatrixParams: []
+                m_VectorParams:
+                - m_NameIndex: 0
+                  m_Index: 0
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 4
+                m_StructParams: []
+                m_Size: 144
+                m_IsPartialCB: 0
+              m_ConstantBufferBindings:
+              - m_NameIndex: 0
+                m_Index: 0
+                m_ArraySize: 1
+              - m_NameIndex: 0
+                m_Index: 1
+                m_ArraySize: 1
+              m_UAVParams: []
+              m_Samplers: []
+            m_ShaderRequirements: 227
+          - serializedVersion: 4
+            m_BlobIndex: 5
+            m_Channels:
+              m_Channels: []
+              m_SourceMap: 0
+            m_GlobalKeywordIndices: 
+            m_LocalKeywordIndices: 
+            m_ShaderHardwareTier: 3
+            m_GpuProgramType: 17
+            m_Parameters:
+              m_VectorParams: []
+              m_MatrixParams: []
+              m_TextureParams:
+              - m_NameIndex: 0
+                m_Index: 0
+                m_SamplerIndex: 2
+                m_MultiSampled: 0
+                m_Dim: 2
+              - m_NameIndex: 0
+                m_Index: 1
+                m_SamplerIndex: 0
+                m_MultiSampled: 0
+                m_Dim: 2
+              - m_NameIndex: 0
+                m_Index: 2
+                m_SamplerIndex: 1
+                m_MultiSampled: 0
+                m_Dim: 2
+              m_BufferParams: []
+              m_ConstantBuffers:
+              - serializedVersion: 2
+                m_NameIndex: 0
+                m_MatrixParams: []
+                m_VectorParams:
+                - m_NameIndex: 0
+                  m_Index: 32
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 36
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 48
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 4
+                - m_NameIndex: 0
+                  m_Index: 68
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 72
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 76
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 80
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 4
+                - m_NameIndex: 0
+                  m_Index: 96
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 364
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                m_StructParams: []
+                m_Size: 496
+                m_IsPartialCB: 0
+              - serializedVersion: 2
+                m_NameIndex: 0
+                m_MatrixParams: []
+                m_VectorParams:
+                - m_NameIndex: 0
+                  m_Index: 0
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 4
+                m_StructParams: []
+                m_Size: 144
+                m_IsPartialCB: 0
+              m_ConstantBufferBindings:
+              - m_NameIndex: 0
+                m_Index: 0
+                m_ArraySize: 1
+              - m_NameIndex: 0
+                m_Index: 1
+                m_ArraySize: 1
+              m_UAVParams: []
+              m_Samplers: []
+            m_ShaderRequirements: 227
+          - serializedVersion: 4
+            m_BlobIndex: 6
+            m_Channels:
+              m_Channels: []
+              m_SourceMap: 0
+            m_GlobalKeywordIndices: 
+            m_LocalKeywordIndices: 
+            m_ShaderHardwareTier: 3
+            m_GpuProgramType: 17
+            m_Parameters:
+              m_VectorParams: []
+              m_MatrixParams: []
+              m_TextureParams:
+              - m_NameIndex: 0
+                m_Index: 0
+                m_SamplerIndex: 2
+                m_MultiSampled: 0
+                m_Dim: 2
+              - m_NameIndex: 0
+                m_Index: 1
+                m_SamplerIndex: 0
+                m_MultiSampled: 0
+                m_Dim: 2
+              - m_NameIndex: 0
+                m_Index: 2
+                m_SamplerIndex: 1
+                m_MultiSampled: 0
+                m_Dim: 2
+              m_BufferParams: []
+              m_ConstantBuffers:
+              - serializedVersion: 2
+                m_NameIndex: 0
+                m_MatrixParams: []
+                m_VectorParams:
+                - m_NameIndex: 0
+                  m_Index: 32
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 36
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 48
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 4
+                - m_NameIndex: 0
+                  m_Index: 68
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 72
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 76
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 80
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 4
+                - m_NameIndex: 0
+                  m_Index: 96
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 364
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 416
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 4
+                m_StructParams: []
+                m_Size: 496
+                m_IsPartialCB: 0
+              - serializedVersion: 2
+                m_NameIndex: 0
+                m_MatrixParams: []
+                m_VectorParams:
+                - m_NameIndex: 0
+                  m_Index: 0
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 4
+                m_StructParams: []
+                m_Size: 144
+                m_IsPartialCB: 0
+              m_ConstantBufferBindings:
+              - m_NameIndex: 0
+                m_Index: 0
+                m_ArraySize: 1
+              - m_NameIndex: 0
+                m_Index: 1
+                m_ArraySize: 1
+              m_UAVParams: []
+              m_Samplers: []
+            m_ShaderRequirements: 227
+          - serializedVersion: 4
+            m_BlobIndex: 7
+            m_Channels:
+              m_Channels: []
+              m_SourceMap: 0
+            m_GlobalKeywordIndices: 
+            m_LocalKeywordIndices: 
+            m_ShaderHardwareTier: 3
+            m_GpuProgramType: 17
+            m_Parameters:
+              m_VectorParams: []
+              m_MatrixParams: []
+              m_TextureParams:
+              - m_NameIndex: 0
+                m_Index: 0
+                m_SamplerIndex: 2
+                m_MultiSampled: 0
+                m_Dim: 2
+              - m_NameIndex: 0
+                m_Index: 1
+                m_SamplerIndex: 0
+                m_MultiSampled: 0
+                m_Dim: 2
+              - m_NameIndex: 0
+                m_Index: 2
+                m_SamplerIndex: 1
+                m_MultiSampled: 0
+                m_Dim: 2
+              m_BufferParams: []
+              m_ConstantBuffers:
+              - serializedVersion: 2
+                m_NameIndex: 0
+                m_MatrixParams: []
+                m_VectorParams:
+                - m_NameIndex: 0
+                  m_Index: 32
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 36
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 48
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 4
+                - m_NameIndex: 0
+                  m_Index: 68
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 72
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 76
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 80
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 4
+                - m_NameIndex: 0
+                  m_Index: 96
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 364
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 1
+                - m_NameIndex: 0
+                  m_Index: 416
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 4
+                m_StructParams: []
+                m_Size: 496
+                m_IsPartialCB: 0
+              - serializedVersion: 2
+                m_NameIndex: 0
+                m_MatrixParams: []
+                m_VectorParams:
+                - m_NameIndex: 0
+                  m_Index: 0
+                  m_ArraySize: 0
+                  m_Type: 0
+                  m_Dim: 4
+                m_StructParams: []
+                m_Size: 144
+                m_IsPartialCB: 0
+              m_ConstantBufferBindings:
+              - m_NameIndex: 0
+                m_Index: 0
+                m_ArraySize: 1
+              - m_NameIndex: 0
+                m_Index: 1
+                m_ArraySize: 1
+              m_UAVParams: []
+              m_Samplers: []
+            m_ShaderRequirements: 227
+          m_CommonParameters:
+            m_VectorParams: []
+            m_MatrixParams: []
+            m_TextureParams: []
+            m_BufferParams: []
+            m_ConstantBuffers: []
+            m_ConstantBufferBindings: []
+            m_UAVParams: []
+            m_Samplers: []
+        progGeometry:
+          m_SubPrograms: []
+          m_CommonParameters:
+            m_VectorParams: []
+            m_MatrixParams: []
+            m_TextureParams: []
+            m_BufferParams: []
+            m_ConstantBuffers: []
+            m_ConstantBufferBindings: []
+            m_UAVParams: []
+            m_Samplers: []
+        progHull:
+          m_SubPrograms: []
+          m_CommonParameters:
+            m_VectorParams: []
+            m_MatrixParams: []
+            m_TextureParams: []
+            m_BufferParams: []
+            m_ConstantBuffers: []
+            m_ConstantBufferBindings: []
+            m_UAVParams: []
+            m_Samplers: []
+        progDomain:
+          m_SubPrograms: []
+          m_CommonParameters:
+            m_VectorParams: []
+            m_MatrixParams: []
+            m_TextureParams: []
+            m_BufferParams: []
+            m_ConstantBuffers: []
+            m_ConstantBufferBindings: []
+            m_UAVParams: []
+            m_Samplers: []
+        progRayTracing:
+          m_SubPrograms: []
+          m_CommonParameters:
+            m_VectorParams: []
+            m_MatrixParams: []
+            m_TextureParams: []
+            m_BufferParams: []
+            m_ConstantBuffers: []
+            m_ConstantBufferBindings: []
+            m_UAVParams: []
+            m_Samplers: []
+        m_HasInstancingVariant: 0
+        m_HasProceduralInstancingVariant: 0
+        m_UseName: 
+        m_Name: 
+        m_TextureName: 
+        m_Tags:
+          tags: {}
+        m_PackageRequirements:
+          m_Requirements: []
+          m_StatusMessage: 
+          m_CombinedStatus: 0
+      m_Tags:
+        tags:
+          IGNOREPROJECTOR: true
+          QUEUE: Overlay
+          RenderType: Transparent
+      m_LOD: 0
+      m_PackageRequirements:
+        m_Requirements: []
+        m_StatusMessage: 
+        m_CombinedStatus: 0
+    m_Name: TextMeshPro/Distance Field Overlay
+    m_CustomEditorName: TMPro.EditorUtilities.TMP_SDFShaderGUI
+    m_FallbackName: TextMeshPro/Mobile/Distance Field
+    m_Dependencies: []
+    m_DisableNoSubshadersMessage: 0
+  platforms: 
+  offsets: []
+  compressedLengths: []
+  decompressedLengths: []
+  compressedBlob: 
+  m_Dependencies:
+  - {fileID: 4800000, guid: 6d955ba620872eb4b9ebc8e03a7380d1, type: 2}
+  m_NonModifiableTextures: {}
+  m_ShaderIsBaked: 1
+  m_DefaultTextures: {}
+  m_CompileInfo:
+    m_Snippets: {}
+    m_MeshComponentsFromSnippets: 0
+    m_HasSurfaceShaders: 0
+    m_HasFixedFunctionShaders: 0
+  m_CompileSmokeTestAfterImport: 0

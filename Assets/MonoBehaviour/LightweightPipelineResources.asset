@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca3a9ac3f69692e4ba4113247d6d45c8, type: 3}
+  m_Name: LightweightPipelineResources
+  m_EditorClassIdentifier:
+  BlitShader: {fileID: 4800000, guid: 264c563d94e69884188ab4c6222a3308, type: 2}
+  CopyDepthShader: {fileID: 4800000, guid: 905498643ee5e604e9cbc867aec9eccf, type: 2}
+  ScreenSpaceShadowShader: {fileID: 4800000, guid: e8bdefe6c3fd393459429c68f4c57fb2, type: 2}
+  SamplingShader: {fileID: 4800000, guid: a5b6eec72b24bb7489a35cf352db4a17, type: 2}
