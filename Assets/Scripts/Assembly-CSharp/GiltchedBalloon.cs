@@ -10,6 +10,7 @@ public class GiltchedBalloon : MonoBehaviour
     {
         if (!other.gameObject.tag.Contains("Player") && !other.GetComponent<GiltchedBalloon>())
         {
+            if (Random.Range(0, 100) == 99) Instantiate(text99, other.transform.position, other.transform.rotation).transform.localScale = other.transform.localScale;
             Destroy(other.gameObject);
             gc.learnMusic.PlayOneShot(hit, 99);
             for (int i = 0; i < 2; i++)
@@ -22,4 +23,5 @@ public class GiltchedBalloon : MonoBehaviour
     }
     public AudioClip hit;
     public GameControllerScript gc => FindFirstObjectByType<GameControllerScript>();
+    public GameObject text99;
 }

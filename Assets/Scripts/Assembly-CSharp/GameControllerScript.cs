@@ -9,7 +9,6 @@ public class GameControllerScript : MonoBehaviour
 {
 	public CursorControllerScript cursorController;
 	public PlayerScript player;
-	public bool disabled;
 
 	// Token: 0x04000623 RID: 1571
 	public CharacterController playerCharacter;
@@ -169,8 +168,6 @@ public class GameControllerScript : MonoBehaviour
 #if UNITY_EDITOR
 		if (Input.GetKeyDown(KeyCode.F))
 		{
-			ActivateLearningGame();
-			DeactivateLearningGame(null);
 			ActivateSpoopMode(false);
 			GetAngry(-99f);
 			CollectNotebook(maxNotebooks);
@@ -180,14 +177,6 @@ public class GameControllerScript : MonoBehaviour
 			CollectNotebook(99);
 		}
 #endif
-		if (disabled)
-		{
-			return;
-		}
-		if ((notebooks >= maxNotebooks) & (mode == "story"))
-		{
-			camera.GetComponent<CameraScript>().oaf = 1;
-		}
 		Ray ray = Camera.main.ScreenPointToRay(new Vector3(Screen.width / 2, Screen.height / 2, 0f));
 		RaycastHit hitInfo;
 		if (Physics.Raycast(ray, out hitInfo))
@@ -317,13 +306,13 @@ public class GameControllerScript : MonoBehaviour
 	{
 		if (mode == "story")
 		{
-			notebookCount.text = notebooks + "/" + maxNotebooks + " Balloons";
+			notebookCount.text = Mathf.Min(notebooks, 99) + "/" + Mathf.Min(Mathf.Max(notebooks, maxNotebooks), 99) + " Balloons";
 		}
 		else
 		{
 			notebookCount.text = notebooks + " Balloons";
 		}
-		if (notebooks == 99)
+		if (notebooks >= 99)
 		{
 			ActivateFinaleMode();
 		}
@@ -403,10 +392,16 @@ public class GameControllerScript : MonoBehaviour
 		schoolMusic.clip = mus_99;
 		schoolMusic.loop = true;
 		schoolMusic.Play();
-		mgr.StartEvent();
-		GetAngry(99);
 		baldi.name = "";
 		Instantiate(giltched, baldi.transform.position, Random.rotation);
+
+		RenderSettings.ambientLight = Color.red;
+
+		for (int i = 0; i < 99; i++)
+		{
+			mgr.StartEvent();
+			GetAngry(99);
+		}
 	}
 	public AudioClip mus_99;
 	public AudioClip mus_Free;

@@ -22,10 +22,7 @@ public class CameraRaycaster : MonoBehaviour
                 hit.transform.GetComponent<IClickable>().OnSighted(player);
             }
             clickable = hit.transform.GetComponent<IClickable>();
-            if (Input.GetKey(KeyCode.Mouse0) && Time.timeScale != 0)
-            {
-                clickable?.Click();
-            }
+            if (Input.GetKeyDown(KeyCode.Mouse0) && Time.timeScale != 0) clickable?.Click();
             Debug.DrawRay(transform.position, transform.forward * 10, Color.red);
         }
         else

@@ -4,78 +4,76 @@ using UnityEngine.SceneManagement;
 
 public class Basket : MonoBehaviour, IClickable
 {
-    public Transform privot;
-    private PlayerScript player;
+    public Transform pivot, camPivot, testPivot;
+    [SerializeField] private PlayerScript player;
     public AudioSource cover;
     public AudioClip audDone;
-    public bool open;
+    public bool open, flying;
     public float floatDistance;
+
     public void Click()
     {
         for (int i = 0; i < player.balloon.Count; i++)
         {
             player.balloon[i].basket = this;
             player.balloon[i].tracking = false;
+            player.balloon[i].transform.SetParent(pivot, true);
         }
         player.balloon.Clear();
-        if (player.gc.finaleMode && open)
+        if (player.gc.finaleMode && open && !flying)
         {
+            flying = true;
             StartCoroutine(StuckPlayer());
         }
     }
     private IEnumerator StuckPlayer()
     {
-        player.gc.disabled = true;
+        pivot.gameObject.SetActive(false);
         player.gameObject.SetActive(false);
-        player.transform.rotation = privot.rotation;
         StartCoroutine(player.KeepTheHudOff());
-        Vector3 vector = transform.position + Vector3.up * 5;
-        while (player.transform.position != vector)
+
+        var cam = player.gc.camera.GetComponent<CameraScript>();
+        cam.fullControl = true;
+
+        while (cam.transform.position != camPivot.transform.position || cam.transform.rotation != camPivot.transform.rotation)
         {
-            player.transform.position = Vector3.MoveTowards(player.transform.position, vector, Time.deltaTime * 32);
+            cam.transform.position = Vector3.MoveTowards(cam.transform.position, camPivot.transform.position, Time.deltaTime * 5);
+            cam.transform.rotation = Quaternion.RotateTowards(cam.transform.rotation, camPivot.transform.rotation, Time.deltaTime * 25);
             yield return null;
         }
-        transform.GetChild(1).gameObject.SetActive(false);
-        while (transform.position.y < 512)
+        cam.transform.SetParent(camPivot);
+        yield return null;
+
+        float v = 0;
+        while (transform.position.y < 128)
         {
-            player.transform.position = transform.position + Vector3.up * 5;
-            transform.position += Vector3.up * Time.deltaTime * 64;
-            yield return null;
-        }
-        RenderSettings.skybox = player.blackSky;
-        while (Camera.main.farClipPlane > 0)
-        {
-            Camera.main.farClipPlane -= Time.deltaTime * 500;
+            v = Mathf.MoveTowards(v, 32, Time.deltaTime);
+            transform.position += Vector3.up * Time.deltaTime * v;
             yield return null;
         }
         SceneManager.LoadSceneAsync("Results");
     }
     public IEnumerator OpenCover()
     {
-        if (Camera.main.GetComponent<CameraScript>().oaf == 0)
-        {
-            Camera.main.GetComponent<CameraScript>().oaf = 1;
-        }
-        cover.Play();
+        var cam = Camera.main.GetComponent<CameraScript>();
+        bool flag = cam.oaf == 0;
+        if (flag) cam.oaf = 1;
+
         Vector3 vector = new Vector3(-35, 50, 205);
         while (cover.transform.position != vector)
         {
+            if (!cover.isPlaying && !AudioListener.pause) cover.PlayOneShot(cover.clip, float.PositiveInfinity);
             cover.transform.position = Vector3.MoveTowards(cover.transform.position, vector, Time.deltaTime * 4);
             yield return null;
         }
         open = true;
-        cover.clip = audDone;
-        cover.loop = false;
-        cover.Play();
-        if (Camera.main.GetComponent<CameraScript>().oaf == 1)
-        {
-            Camera.main.GetComponent<CameraScript>().oaf = 0;
-        }
+        cover.PlayOneShot(audDone, float.PositiveInfinity);
+
+        if (flag) cam.oaf = 0;
     }
 
     public void OnSighted(PlayerScript ps)
     {
-        player = ps;
     }
 
     public void OnUnSighted()

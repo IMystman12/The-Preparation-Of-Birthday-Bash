@@ -40,14 +40,15 @@ public class CameraScript : MonoBehaviour
 
 	private float volume;
 
-	private float potentialVolume;
-
 	private int lastSample;
 
 	private int sampleBuffer;
 
+	public bool fullControl;
+
 	private void Update()
 	{
+		if (fullControl) return;
 		if (audioSource.isPlaying)
 		{
 			if (audioSource.clip != currentClip)
@@ -80,22 +81,16 @@ public class CameraScript : MonoBehaviour
 			}
 			jumpHeightV3 = new Vector3(0f, jumpHeight, 0f);
 		}
-		if (UnityEngine.Input.GetKey(KeyCode.Space))
-		{
-			lookBehind = 180;
-		}
-		else
-		{
-			lookBehind = 0;
-		}
+		Camera.main.cullingMask = Input.GetKey(KeyCode.Tab) ? -1 : 1847;
+		lookBehind = Input.GetKey(KeyCode.Space) ? 180 : 0;
 	}
 
 	private void LateUpdate()
 	{
-		base.transform.position = player.transform.position + offset;
+		if (fullControl) return;
 		if (!ps.gameOver & !ps.jumpRope)
 		{
-			base.transform.position = player.transform.position + offset;
+			base.transform.position = player.transform.position + offset + shakeOffset;
 			base.transform.rotation = player.transform.rotation * Quaternion.Euler(0f, lookBehind, 0f);
 		}
 		else if (ps.gameOver)
@@ -108,6 +103,5 @@ public class CameraScript : MonoBehaviour
 			base.transform.position = player.transform.position + offset + jumpHeightV3;
 			base.transform.rotation = player.transform.rotation;
 		}
-		transform.position += shakeOffset;
 	}
 }

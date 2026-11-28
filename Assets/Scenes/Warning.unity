@@ -467,11 +467,11 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: <color=red>WARNING!</color>\nThe Prepartion Of <color=red>Birthday Bash</color>
-    is a mild <color=green>horror game</color> and this is not educational software.\n\nWhile
-    horror elements are relatively light at this stage of the game's development,
-    there are still a few jumpscares and other elements that might frighten some
-    players.\n\nPRESS TO CONTINUE
+  m_text: <color=red>WARNING!</color>\nThe PREPARATION for the... <color=red>Birthday
+    Bash!</color> is a mild <color=green>horror game</color> and this is not educational
+    software.\n\nWhile horror elements are relatively light at this stage of the
+    game's development, there are still a few jumpscares and other elements that
+    might frighten some players.\n\nPRESS TO CONTINUE
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: a7fa73c2884a12a4a9cd09626cddaab0, type: 2}
   m_sharedMaterial: {fileID: -26663853161211577, guid: a7fa73c2884a12a4a9cd09626cddaab0,

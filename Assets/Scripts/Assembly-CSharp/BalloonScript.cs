@@ -86,8 +86,7 @@ public class BalloonScript : MonoBehaviour, IClickable
 		{
 			bsc.GetAngry(0.2f);
 			gc.player.stamina = gc.player.maxStamina;
-			gc.ActivateLearningGame();
-			gc.DeactivateLearningGame(null);
+			
 			if (!gc.spoopMode)
 			{
 				gc.ActivateSpoopMode(false);
@@ -118,13 +117,13 @@ public class BalloonScript : MonoBehaviour, IClickable
 		Vector3 vector = Vector3.forward * 5 + Vector3.up * -3;
 		while (tracking)
 		{
-			sprite.transform.localPosition = Vector3.MoveTowards(sprite.transform.localPosition, vector, Time.deltaTime * 64);
+			sprite.transform.position = Vector3.MoveTowards(sprite.transform.position, player.position + player.rotation * vector, Time.deltaTime * 64);
 			transform.position = player.position;
 			transform.rotation = player.rotation;
 			yield return null;
 		}
 		rb.constraints = RigidbodyConstraints.None;
-		vector = basket.privot.position;
+		vector = basket.pivot.position;
 		while (transform.position != vector)
 		{
 			transform.position = Vector3.MoveTowards(transform.position, vector, Time.deltaTime * 64f);
@@ -141,10 +140,10 @@ public class BalloonScript : MonoBehaviour, IClickable
 		{
 			direction = Vector3.up;
 			line.SetPosition(0, transform.position);
-			line.SetPosition(1, basket.privot.position);
-			if (Vector3.Distance(transform.position, basket.privot.position) > basket.floatDistance)
+			line.SetPosition(1, basket.pivot.position);
+			if (Vector3.Distance(transform.position, basket.pivot.position) > basket.floatDistance)
 			{
-				transform.position = basket.privot.position + (transform.position - basket.privot.position).normalized * basket.floatDistance;
+				transform.position = basket.pivot.position + (transform.position - basket.pivot.position).normalized * basket.floatDistance;
 			}
 			yield return null;
 		}

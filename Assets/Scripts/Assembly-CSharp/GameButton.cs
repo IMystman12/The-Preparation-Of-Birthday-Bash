@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -72,14 +73,12 @@ public class GameButton : MonoBehaviour, IClickable
 }
 public class TaskQueen
 {
-    public delegate void TaskTemporay();
-    public bool isEmpty => (bools.Count <= 0);
+    public bool isEmpty => bools.Count <= 0;
     [SerializeField] private MonoBehaviour machine;
     [SerializeField] private List<bool> bools = new List<bool>();
-    [SerializeField] private List<TaskTemporay> temporays = new List<TaskTemporay>();
+    [SerializeField] private List<Action> temps = new List<Action>();
     [SerializeField] private List<IEnumerator> enumerators = new List<IEnumerator>();
     [SerializeField] private bool loop;
-    [SerializeField] private int index;
     public void Initialize(MonoBehaviour behaviour)
     {
         machine = behaviour;
@@ -90,7 +89,6 @@ public class TaskQueen
         if (loop != val)
         {
             loop = val;
-            index = 0;
         }
     }
     public void Next()
@@ -104,16 +102,16 @@ public class TaskQueen
             }
             else
             {
-                temporays[0].Invoke();
-                temporays.RemoveAt(0);
+                temps[0].Invoke();
+                temps.RemoveAt(0);
             }
             bools.RemoveAt(0);
         }
     }
-    public static TaskQueen operator +(TaskQueen queen, TaskTemporay task)
+    public static TaskQueen operator +(TaskQueen queen, Action task)
     {
         queen.bools.Add(false);
-        queen.temporays.Add(task);
+        queen.temps.Add(task);
         return queen;
     }
     public static TaskQueen operator +(TaskQueen queen, IEnumerator task)
@@ -122,14 +120,14 @@ public class TaskQueen
         queen.enumerators.Add(task);
         return queen;
     }
-    public static TaskQueen operator -(TaskQueen queen, TaskTemporay task)
+    public static TaskQueen operator -(TaskQueen queen, Action task)
     {
-        for (int i = 0; i < queen.temporays.Count; i++)
+        for (int i = 0; i < queen.temps.Count; i++)
         {
-            if (queen.temporays[i] == task)
+            if (queen.temps[i] == task)
             {
                 queen.bools.RemoveAt(i);
-                queen.temporays.RemoveAt(i);
+                queen.temps.RemoveAt(i);
                 return queen;
             }
         }

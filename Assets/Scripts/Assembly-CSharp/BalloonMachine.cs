@@ -29,10 +29,7 @@ public class BalloonMachine : MonoBehaviour
             queen.Initialize(this);
         }
     }
-    private void OnDestroy()
-    {
-        workedMachines.Remove(this);
-    }
+    private void OnDestroy() => workedMachines.Remove(this);
     public IEnumerator DoorAnimate()
     {
         source.PlayOneShot(aud_Door);
@@ -41,7 +38,7 @@ public class BalloonMachine : MonoBehaviour
         while (t > 0)
         {
             delta = Time.deltaTime * speed;
-            t -= delta;
+            t = Mathf.MoveTowards(t, 0, delta);
             door.Rotate(0, delta, 0);
             yield return null;
         }
@@ -52,7 +49,7 @@ public class BalloonMachine : MonoBehaviour
         source.clip = aud_Working;
         source.loop = true;
         source.Play();
-        yield return new WaitForSeconds(particle.main.duration);
+        yield return  new WaitForSeconds(particle.main.duration);
         source.Stop();
         queen.Next();
     }
@@ -69,7 +66,7 @@ public class BalloonMachine : MonoBehaviour
             yield return null;
         }
         balloon.colliderBase.enabled = true;
-        if (workedMachines.Count == FindObjectsOfType<BalloonMachine>().Length)
+        if (workedMachines.Count >= 12)
         {
             for (int i = 0; i < workedMachines.Count; i++)
             {
